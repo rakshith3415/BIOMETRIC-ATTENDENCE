@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.attendanceapp",
+  "appName": "AttendanceApp",
+  "webDir": "./",
+  "bundledWebRuntime": false
+}

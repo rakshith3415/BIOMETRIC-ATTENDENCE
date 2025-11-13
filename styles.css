@@ -1,0 +1,14 @@
+:root{--bg:#f7f8fb;--card:#fff;--accent:#0b67ff}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:#111}
+.container{max-width:720px;margin:24px auto;padding:16px}
+h1{font-size:1.5rem;margin-bottom:12px}
+.card{background:var(--card);padding:12px;margin-bottom:12px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.04)}
+label{display:block;font-size:0.85rem;margin-top:8px}
+input{width:100%;padding:10px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+.row{display:flex;gap:8px;margin-top:12px}
+button{padding:10px;border-radius:8px;border:0;background:var(--accent);color:white;cursor:pointer}
+button[disabled]{opacity:0.6;cursor:not-allowed}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+[role="status"]{min-height:1.4em;margin-top:8px;color:#333}
